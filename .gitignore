@@ -21,3 +21,4 @@ venv/
 Thumbs.db
 *.tgz
 understand-anything-plugin/packages/dashboard/dist-cloud
+docs/troubleshooting-waiting-for-model.md
